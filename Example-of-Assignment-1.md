@@ -16,3 +16,7 @@ The marks will be given based on the:
 
 ## PLAGIARISM CHECK:
 No mark will be given for plagiarism activities.
+
+## REFERENCES:
+Guide for APA style  
+https://web.library.uq.edu.au/files/26505/APA-6th-edition-style-guide.pdf
