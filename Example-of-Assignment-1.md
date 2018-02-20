@@ -14,7 +14,7 @@ The marks will be given based on the:
 1. Correctness of the results.
 2. The quality of the system.
 
-## PLAGIARISM CHECK:
+## PLAGIARISM:
 No mark will be given for plagiarism activities.
 
 ## REFERENCES:
