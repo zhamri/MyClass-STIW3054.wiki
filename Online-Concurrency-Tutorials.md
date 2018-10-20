@@ -1,0 +1,16 @@
+## Useful Online Concurrency Tutorials
+
+1. [Oracle](https://docs.oracle.com/javase/tutorial/essential/concurrency/)
+1. [winterbe](https://winterbe.com/posts/2015/04/07/java8-concurrency-tutorial-thread-executor-examples/)
+1. [tutorialspoint](https://www.tutorialspoint.com/java_concurrency/)
+1. [howtodoinjava](https://howtodoinjava.com/java-concurrency-tutorial/) 
+1. [vogella](http://www.vogella.com/tutorials/JavaConcurrency/article.html)
+1. [jenkov](http://tutorials.jenkov.com/java-concurrency/index.html)
+1. [baeldung](https://www.baeldung.com/java-concurrency)
+1. [farenda](http://farenda.com/java-concurrency-tutorial/)
+1. [javarticles](http://www.javarticles.com/java-concurrency-tutorials)
+1. [javacodegeeks](https://www.javacodegeeks.com/2011/09/java-concurrency-tutorial-thread-pools.html)
+1. [decodejava](https://www.decodejava.com/java-threads.htm)
+1. [netjs](https://netjs.blogspot.com/p/java-concurrency-tutorial.html)
+1. [callicoder](https://www.callicoder.com/java-concurrency-multithreading-basics/)
+1. [theserverside](https://www.theserverside.com/discussions/thread/81311.html)
