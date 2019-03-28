@@ -4,10 +4,10 @@ You are required to develop a real-time system using Java programming language. 
 1. Download all java files from GitHub to your computer based on listed GitHub accounts. The list can be obtained from the TEST_FILES.
 2. The folder name or location to be downloaded to your computer will be specified (input) by the user.
 3. If there are errors occur during the downloading activities, all the errors must be stored in **log files**.
-4. If the downloading process take more than 1 minute, that process will be terminated. The termination time will be stored in **log files**.
+4. If the downloading process takes more than 1 minute, that process will be terminated. The termination time will be stored in **log files**.
 5. After all the files have been downloaded to your computer, the system will immediately compile all java files in a specific folder.
 6. If there are errors occur during the compiling activities, all the errors must be stored in **error files**.
-7. Then the system will run all successful compiled files. All the results must be stored in **output files**.
+7. Then the system will run all successfully compiled files. All the results must be stored in **output files**.
 8. Finally, the system should be able to produce the following reports: 
    * compilation of all output files in ONE (1) pdf file.
    * compilation of all error files in ONE (1) pdf file.
@@ -28,7 +28,7 @@ https://github.com/zhamri/STIW3054-RT-Programming/tree/master/src/Test_files/Gro
 ## DELIVERY of PRODUCTS:
 1. Class Diagram
 2. Source Codes
-3. Testing Report using any automated testing tool
+3. Testing Report using an automated testing tool
 4. User Manual
 5. List of all references.
 
@@ -36,8 +36,8 @@ https://github.com/zhamri/STIW3054-RT-Programming/tree/master/src/Test_files/Gro
 The marks will be given based on the:  
 1. Fulfillment of the requirements.
 2. Completeness of the product deliveries. 
-3. Correctness of the results.
-4. Correctness of the time.
+3. The correctness of the results.
+4. The correctness of the time.
 5. The quality of source codes
 6. The usability of the system
 7. Video presentations.
