@@ -1,1 +1,1 @@
-YouTube Channel --> [JavaDeveloperNotes (JNotes)](https://bit.ly/JNotes)
+YouTube Channel --> [MyNotes](https://bit.ly/JNotes)
