@@ -29,6 +29,23 @@
 |  Examination  | 40%                                       |  
 
 
+## Assessment Methods A201 (100% Coursework)
+
+|Methods                | Percentage |
+|---------------------- |-----------:|
+|Quiz 1                 | 5%  |
+|Quiz 2                 | 5%  |
+|Quiz 3                 | 5%  |
+|Lab Test 1             | 5%  |
+|Lab Test 2             | 5%  |
+|Assignment 1           | 15% |
+|Assignment 2           | 15% |
+|Assignment 3           | 15% |
+|Project (Development)  | 20% |
+|Project (Presentation) | 10%  |
+|Total                  | 100% |
+
+
 ### References:
 1. Friesen, J. (2015). Java Threads and the Concurrency Utilities , NY: Apress.
 1. Burns, A. (2001). Real-Time Systems and Programming Languages: Ada 95, Real-Time Java and Real-Time Posix (3 ed.), NY: Addison Wesley.
