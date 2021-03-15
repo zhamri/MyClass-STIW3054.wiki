@@ -1,5 +1,7 @@
 [Home](https://github.com/zhamri/MyClass-STIW3054/wiki)
 ---
+* [List of related videos](https://github.com/zhamri/MyClass-STIW3054/wiki/MyNotes)
+---
 * [Books](https://github.com/zhamri/MyClass-STIW3054/wiki/Books) 
 * [References](https://github.com/zhamri/MyClass-STIW3054/wiki/References)
 * [Tools](https://github.com/zhamri/MyClass-STIW3054/wiki/Tools)
