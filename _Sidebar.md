@@ -17,6 +17,7 @@
 * [Example of Realtime-Systems](https://github.com/zhamri/MyClass-STIW3054/wiki/Example-of-Realtime-Systems)
 * [Interview Questions](https://github.com/zhamri/MyClass-STIW3054/wiki/Interview-Questions)
 ---
+* [Thread States](https://github.com/zhamri/MyClass-STIW3054/wiki/Thread-States)
 * [Callable](https://github.com/zhamri/MyClass-STIW3054/wiki/Callable)
 * [Quizzes](https://github.com/zhamri/MyClass-STIW3054/wiki/Quizzes)
 ---
