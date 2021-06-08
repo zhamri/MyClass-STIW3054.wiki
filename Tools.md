@@ -1,6 +1,7 @@
 ## Testing Tools
 
 1. [Java Concurrent Animated](https://sourceforge.net/projects/javaconcurrenta/)
+1. [VisualVM](https://visualvm.github.io/download.html)
 1. [Concutest](https://sourceforge.net/p/concutest/wiki/Home/)
 1. [jcstress](https://wiki.openjdk.java.net/display/CodeTools/jcstress)
 1. [MultithreadedTC](http://www.cs.umd.edu/projects/PL/multithreadedtc/overview.html)
