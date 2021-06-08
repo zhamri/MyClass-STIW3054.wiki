@@ -7,3 +7,8 @@
 1. [MultithreadedTC](http://www.cs.umd.edu/projects/PL/multithreadedtc/overview.html)
 1. [JCTools](https://github.com/JCTools/JCTools)
 1. [Java PathFinder](https://ti.arc.nasa.gov/tech/rse/vandv/jpf/)
+
+
+## References
+1. https://www.tutorialspoint.com/intellij_idea/intellij_idea_profiling.htm
+1. https://www.javatpoint.com/intellij-idea-profiler
