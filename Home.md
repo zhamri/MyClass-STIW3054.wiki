@@ -29,7 +29,7 @@
 |  Examination  | 40%                                       |  
 
 
-## Assessment Methods A202 (100% Coursework)
+## Assessment Methods (100% Coursework)
 
 |Methods                | Percentage |
 |---------------------- |-----------:|
