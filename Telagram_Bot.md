@@ -296,3 +296,98 @@ Reply 2: I would like to make a correction
 Reply 0: If you do not wish to proceed with the appointment
 ```
 >1
+
+```
+Thank you for the details, kindly be informed that your appointment has been confirmed.
+```
+
+```
+A confirmation letter was sent to your email, please kindly check your junk mail as well.
+```
+
+```
+Feel free to chat with me again should you require any assistance.
+
+I'm at your service 24x7 :)
+```
+
+```
+Important things to take note of prior to your appointment:-
+ 
+Note:
+1. Please bring your original passport. 
+2. For Australia, Canada and New Zealand visa application, includes urine test, for female applicant you are strongly advised to undergo the tests after 5 to 6 days from your last day of period. 
+3. For UK VISA Applicants please bring along a passport size photo.
+4. For Canada and Australia Visa applicants please send the COVID-19 Vaccination Digital Cert to info@lifecare.com.my for us to submit to immigration portal.
+5. No fasting is required.
+6. The estimated time to complete the tests is 3 hours.
+7. The panel physician will upload your test results directly to immigration via the eMEDICAL Portal within 5 working days (only applicable for Australia, New Zealand, and Canada VISA applicants).
+8. To ease the registration flow, you may purchase the visa package on our website: https://lifecare-admin.dbix.com.my/api/url/VISACUAUS?channel=wa
+ 
+Please read the instructions or guidelines via https://lifecare-admin.dbix.com.my/api/url/VISACUAUS?channel=wa and please ensure all the necessary documents are ready on your check-up day.
+```
+
+```
+Reply 0: Back to Main Menu
+```
+>0
+
+```
+Would you like to enquire about the following? (Please select from below):
+ 
+Reply 1: Make Appointment for Medical Check-Up (A la carte)
+Reply 2: Make Appointment for Medical Check-up Packages
+Reply 3: Make Appointment for Corporate Health Screening
+Reply 4: Make Appointment for Insurance Medical Examination
+Reply 5: Make Appointment for Visa Check-Up
+Reply 6: Make Appointment for Pre-Employment Check Up
+Reply 7: Specialist Clinic
+Reply 8: General Enquiry
+Reply 9: Reschedule Appointment
+Reply 10: Cancel Appointment
+Reply 11: Make an Appointment for Doctor's Consultation
+ 
+Reply COVID if you want to find out more about COVID TESTS
+Reply COVID Vaccine if you want to find out more on CoronaVac (Sinovac Vaccine)
+```
+
+## Another example of messages
+
+```
+Please confirm with the following details, are these correct?
+ 
+PREFERRED DATE: 2022-08-05
+PREFERRED TIME: 09:30
+ 
+Reply 1: Yes
+Reply 2: I would like to make a correction
+ 
+Reply 0: If you do not wish to proceed with the appointment
+```
+
+## Example of the sent email (including the pdf file)
+```
+From: <info@lifecare.com.my>
+Date: Thu, 4 Aug 2022 at 9:30 PM
+Subject: CONFIRMATION OF APPOINTMENT - LIFE CARE DIAGNOSTIC MEDICAL CENTRE
+To: <zhamri@gmail.com>
+Dear ZHAMRI BIN CHE ANI
+
+Greetings from LifeCare Diagnostic Medical Centre.
+
+Please kindly be informed, the appointment is confirmed. Please find the details below:
+
+Name: ZHAMRI BIN CHE ANI 
+IC/Passport Number: 123456789012 
+Date: Friday 5 August 2022
+Time: 09:30
+Purpose: VISA Country: UK (TB TEST) HAP ID Number/ TRN ID/ IME No/ UMI No/ UCI: Not Provided General - Visa Check Up
+For Visa medical check-ups, the estimated time to complete the medical examination is three hours.
+    
+For annual/follow-up health screening medical check-ups including doctor consultations will take up approximately half-day to one day to be completed, depending on the type of test you are doing. You may reschedule your doctor's consultation to another day if you wish to do so. Please refer to the attached General Instruction prior to the check-up for your reference.
+
+Thank you and have a pleasant day ahead.
+
+Best Regards,
+LifeCare Diagnostic Medical Centre
+```
