@@ -27,7 +27,7 @@ Reply 2: No
  
 Reply 0: Back to Main Menu
 ```
->2
+>1
 
 ```
 First of all, may I know which country's Visa is the patient applying for? 
@@ -351,7 +351,7 @@ Reply COVID if you want to find out more about COVID TESTS
 Reply COVID Vaccine if you want to find out more on CoronaVac (Sinovac Vaccine)
 ```
 
-## Another example of messages
+## Example of the message to change the appointment date and time
 
 ```
 Please confirm with the following details, are these correct?
@@ -365,7 +365,7 @@ Reply 2: I would like to make a correction
 Reply 0: If you do not wish to proceed with the appointment
 ```
 
-## Example of the sent email (including the pdf file)
+## Example of the email sent to the customer (including the pdf file)
 ```
 From: <info@lifecare.com.my>
 Date: Thu, 4 Aug 2022 at 9:30 PM
