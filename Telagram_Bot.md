@@ -16,3 +16,27 @@ For Covid-19 drive thru test available Monday-Friday, 8am-12pm, Saturday 8am-11a
 ```
 
 ## Example (Telegram Bot)
+
+```
+Kindly be informed that appointment is required for Visa Medical Check Up. Let's proceed with appointment making!
+
+Are you making appointment for yourself?
+ 
+Reply 1: Yes 
+Reply 2: No
+ 
+Reply 0: Back to Main Menu
+```
+>2
+
+```
+First of all, may I know which country's Visa is the patient applying for? 
+ 
+Reply 1: Australia
+Reply 2: Canada 
+Reply 3: New Zealand 
+Reply 4: UK (TB test)
+ 
+Reply 0: Back to Main Menu
+```
+>4
