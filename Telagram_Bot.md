@@ -42,7 +42,7 @@ Reply 0: Back to Main Menu
 >4
 
 ```
-__Important Note:__
+Important Note:
  
 I) Please provide only one patient detail at a time.
  
