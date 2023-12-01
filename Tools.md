@@ -7,6 +7,7 @@
 1. [MultithreadedTC](http://www.cs.umd.edu/projects/PL/multithreadedtc/overview.html)
 1. [JCTools](https://github.com/JCTools/JCTools)
 1. [Java PathFinder](https://ti.arc.nasa.gov/tech/rse/vandv/jpf/)
+1. [Offset Explorer (formerly Kafka Tool)](https://www.kafkatool.com/index.html)
 
 
 ## References
