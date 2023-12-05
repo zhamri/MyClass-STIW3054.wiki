@@ -1,0 +1,1 @@
+1. [A Practical Approach to Teaching Real-time Programming with Apache Kafka](https://forms.gle/koxYn1iTsXYshudT7)
