@@ -1,5 +1,6 @@
 [Home](https://github.com/zhamri/MyClass-STIW3054/wiki)
 ---
+* [Online Survey](https://github.com/zhamri/MyClass-STIW3054/wiki/Online-Survey)
 * [List of related videos](https://github.com/zhamri/MyClass-STIW3054/wiki/MyNotes)
 ---
 * [Books](https://github.com/zhamri/MyClass-STIW3054/wiki/Books) 
